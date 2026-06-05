@@ -1,0 +1,36 @@
+1.) Architecture of Application : 
+
+
+Steps of creating :
+1.) setup a monorepo application :
+npx create-turbo@latest -> this will setup the project 
+2.) npm install -g pnpm : install pnpm globally 
+3.) move to folder : cd folder
+
+4.) pnpm install 
+
+
+------------------------------------------
+Now setup your apps folder first:
+1.) by adding/removing frontend as needed 1 or 2 
+2.) Add more folders of http backedn and ws backend for backend and setup backend inside there
+3.) cd http-backend npm init -y for package.json folder same do in ws-backend
+4.) for using monorepo usage extends the tsconfig from base.json of packages/typescript-config
+5.) add dependency of typescript config in both the folders of backend package.json also add 
+"exports" in packages/typescript-config package.json file 
+"exports": {
+    "./base.json": "./base.json"
+}
+so it dont give a error to us 
+
+6.) Add scripts in package.json
+//build make our tsc file compiled and form js file in dist folder
+// then dev runs our build/index.js file built by build in previous step 
+// and then start  and build our applicatino and starts it and in mmonorepo cases only build changed files 
+
+for them to work you need to add compileroption src and root and outdir rootdir because they are not defined in base.json
+
+
+
+--------------------------------------------------------
+Intialize simple http server and ws backend using installing react and typescript and in ws-backend install ws and its types 

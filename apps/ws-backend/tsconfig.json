@@ -1,0 +1,10 @@
+// because we are using monorepo we dont install it by command create it manually and include it here from packages.
+
+
+{
+    "extends": "@repo/typescript-config/base.json",
+    "compilerOptions": {
+        "rootDir":"./src",
+        "outDir":"./dist"
+    }
+}
